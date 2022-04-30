@@ -113,7 +113,8 @@ https://multicoin.capital/2018/07/10/the-web3-stack/
 - Tekisalp, Emre: “了解 Web 3 — 用户控制的互联网。 Coinbase 剖析 Web 3 开发背后的动机和技术（Understanding Web 3 — A User Controlled Internet. Coinbase breaks down the motivation and technology behind the development of Web 3）”, Coinbase, 2018年8月29日, 检索自：
 https://blog.coinbase.com/understanding-web-3-a-user-controlled-internet-a39c21cf83f3
 
-- Thomas, John; Mantri, Pam: "复杂的自适应区块链治理（Complex Adaptive Blockchain Governance）", MATEC Web of Conferences 223, 01010 (2018) https://doi.org/10.1051/matecconf/201822301010 ICAD 2018, , retrieved from: https://www.matec-conferences.org/articles/matecconf/pdf/2018/82/matecconf_icad2018_01010.pdf
+- Thomas, John; Mantri, Pam: "复杂的自适应区块链治理（Complex Adaptive Blockchain Governance）", MATEC Web of Conferences 223, 01010 (2018) https://doi.org/10.1051/matecconf/201822301010 ICAD 2018, 检索自：
+https://www.matec-conferences.org/articles/matecconf/pdf/2018/82/matecconf_icad2018_01010.pdf
 
 - Tual, Stephan: “重温 Web 3.0 — 第一部分：“跨链和跨协议（Web 3.0 Revisited — Part One: “Across Chains and Across Protocols）”, 2017年5月26日：https://blog.stephantual.com/web-3-0-revisited-part-one-across-chains-and-across-protocols-4282b01054c5
 

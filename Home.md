@@ -4,13 +4,6 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 
 目录
 
-打印和许可
-- 关于本书
-- 如何阅读本书
-- 致谢
-- 表格和数字
-- 介绍
-
 [Web3 基础](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/Web3-%E5%9F%BA%E7%A1%80)
 - 代币化网络: Web3, 有状态的网络
 - 代币追踪：比特币、区块链和其他分布式账本

@@ -48,23 +48,23 @@ Web3 开发者社区在过去几年中一直在发展。不同的团队正在研
 
 传统应用程序使用 HTML、CSS 或 javascript 来呈现网页或移动应用。网页或移动应用的前端与一个或多个集中式数据库进行交互。例如，当你使用 Twitter、Facebook、Amazon 或 Airbnb 等服务时，该网页将调用 API 来处理存储在其服务器上的你的个人数据和其他必要信息，并在前端显示出来。这些应用使用用户 ID 和密码来识别和验证，安全性较低，因为个性化数据存储在服务提供商的服务器上。
 
-去中心化应用看起来与当前的网站或移动应用没有区别。前端代表你所看到的，后端代表整个业务逻辑。去中心化应用是一个区块链客户端，被称为“钱包”。它使用相同的技术来呈现网页或移动应用（比如 HTML、CSS、Javascript），但与区块链网络而不是服务器进行通信，在智能合约网络的情况下，还与智能合约进行通信（延伸阅读：第 2 部分 - 智能合约）。钱包还管理公私钥对和区块链地址，为网络节点提供唯一身份，以便它们可以安全地与网络交互（延伸阅读：第 1 部分 - 代币安全和以用户为中心的身份）。智能合约代表去中心化应用的核心业务逻辑，并处理来自网络内部和外部的数据馈送以管理所有网络参与者的状态（延伸阅读：第 1 部分 - 智能合约）。如果区块链客户端是全节点，它还将管理账本的完整状态（延伸阅读：第 1 部分 - 比特币、区块链和其他分布式账本）。在这种情况下，区块链客户端执行 HTTP 客户端和服务器的功能，因为所有数据都存储在客户端。前端数据，包括音频或视频文件和其他文档，可以集中存储在“Swarm”或“IPFS”等去中心化存储网络上并由其管理。在撰写本书时，这些数据大部分仍由服务器存储和管理。
+去中心化应用看起来与当前的网站或移动应用没有区别。前端代表你所看到的，后端代表整个业务逻辑。去中心化应用是称为“钱包”的区块链客户端。它使用相同的技术来呈现网页或移动应用（比如 HTML、CSS、Javascript），但与区块链网络而不是服务器进行通信，在智能合约网络的情况下，还与智能合约进行通信（延伸阅读：第 2 部分 - 智能合约）。钱包还管理公私钥对和区块链地址，为网络节点提供唯一身份，以便它们可以安全地与网络交互（延伸阅读：第 1 部分 - 代币安全和以用户为中心的身份）。智能合约代表去中心化应用的核心业务逻辑，并处理来自网络内部和外部的数据馈送以管理所有网络参与者的状态（延伸阅读：第 1 部分 - 智能合约）。如果区块链客户端是全节点，它还将管理账本的完整状态（延伸阅读：第 1 部分 - 比特币、区块链和其他分布式账本）。在这种情况下，区块链客户端执行 HTTP 客户端和服务器的功能，因为所有数据都存储在客户端。前端数据，包括音频或视频文件和其他文档，可以集中存储在“Swarm”或“IPFS”等去中心化存储网络上并由其管理。在撰写本书时，这些数据大部分仍由服务器存储和管理。
 
-对于普通用户而言，去中心化应用的外观和感觉必须与现有应用相同，这意味着如果要在更大范围内采用它们，它们需要易于使用和直观。目前，钱包软件和密钥管理很困难，这可能是 Web3 应用大规模采用的瓶颈。此外，只有当对集中式解决方案的不信任程度高到足以保证当前在可用性方面的权衡时，才会发生大规模采用。
+对于普通用户而言，去中心化应用的外观和感觉必须与现有应用相同，这意味着如果要在更大范围内采用它们，它们需要直观和易于使用。目前，钱包软件和密钥管理很困难，这可能是 Web3 应用大规模采用的瓶颈。此外，只有当对集中式解决方案的不信任程度高到足以和当前的可用性达成平衡时，才会发生大规模采用。
 
-## Chapter Summary
+## 本章总结
 
-> The Internet we have today is broken. We do not control our data, nor do we have a native value settlement layer. Every time we interact over the Internet, copies of our data get sent to the server of a service provider, and every time that happens, we lose control over our data. This raises issues of trust. \
+> 我们今天拥有的互联网已经出了问题。我们无法控制我们的数据，也没有原生价值结算层。每次我们通过 Internet 进行交互时，我们的数据副本都会发送到服务提供商的服务器，每次发生这种情况时，我们都会失去对数据的控制。这引发了信任问题。
 
-> The Internet we use today stores and manages data on the servers of trusted institutions. In the Web3 data is stored in multiple copies of a P2P network, and the management rules are formalized in the protocol, and secured by majority consensus of all network participants, often (but not always) incentivized with a network token for their activities_._ \
+> 我们今天使用的互联网在受信任机构的服务器上存储和管理数据。而在 Web3 中，数据存储在点对点网络的多个副本中，管理规则被固化在协议中，并由所有网络参与者的多数共识保护，通常（但不总是）通过网络代币激励他们的活动。
 
-> In the Web3 the state of the network (represented by the ledger) is collectively maintained. \
+> 在 Web3 中，网络状态（由账本表示）是由集体维护的。
 
-> While the Web2 was a front-end revolution, the Web3 is a backend revolution, introducing a universal state layer. It is a set of protocols led by a blockchain network or similar distributed ledger, which intends to reinvent how the Internet is wired in the backend. The Web3 combines the system functions of the Internet with the system functions of computers. \
+> Web2 是一场前端革命，Web3 则是一场后端革命，它引入了一个通用的状态层。它是由区块链网络或类似的分布式账本主导的一组协议，旨在重塑互联网在后端的连接方式。Web3结合了互联网的系统功能和计算机的系统功能。
 
-> As opposed to centralized applications that run on a single computer, decentralized applications run on a P2P network of computers. They have existed since the advent of P2P networks. Decentralized applications don’t necessarily need to run on top of a blockchain network. \
+> 与在单台计算机上运行的集中式应用相反，分布式应用在计算机的点对点网络上运行。自点对点网络出现以来，它们就已经存在。去中心化应用不一定需要在区块链网络上运行。
 
-> A decentralized application is a blockchain client called “wallet.” It uses the same technologies to render a webpage or a mobile app (like HTML, CSS, Javascript) but communicates with a blockchain network instead of a server and, in the case of smart contract networks, also the smart contracts. The wallet also manages the public-private key-pair and the blockchain address, to provide a unique identity for network nodes and allow them to interact with the network. \
+> 去中心化应用是称为“钱包”的区块链客户端。它使用相同的技术来呈现网页或移动应用（如 HTML、CSS、Javascript），但与区块链网络而不是服务器进行通信，在智能合约网络的情况下，还与智能合约进行通信。钱包还管理公私钥对和区块链地址，为网络节点提供唯一身份并允许它们与网络交互。
 
 ## 章节参考 & 延伸阅读
 
@@ -122,13 +122,13 @@ Web3 开发者社区在过去几年中一直在发展。不同的团队正在研
 
 - Storj: https://storj.io
 
-- Swarm: https://swarm-guide.readthedocs.io/en/latest/_
+- Swarm: https://swarm-guide.readthedocs.io/en/latest/
 
 ## 脚注
 
-[^1]: Please note that similar terms, like Web 3.0, are used by other domains. They often refer to a more intelligent Web or semantic Web, including machine learning and AI, focusing on the convergence of several key emerging technologies. In the context of blockchain, the term is used by many in the scene to refer to a more decentralized Internet, and it is generally referred to as Web3 (not Web 3.0).
+[^1]: 请注意，其他域也使用类似的术语，例如 Web 3.0，它们通常指的是更智能的 Web 或语义网，包括机器学习和 AI，专注于几种关键新兴技术的融合。在区块链的语境中，这个词被业内很多人用来指代更加去中心化的互联网，一般被称为Web3（不是Web 3.0）。
 
-[^2]: “Privacy by Design” refers to “data protection through technology design.” (https://gdpr-info.eu/issues/privacy-by-design)
+[^2]: “设计隐私”（Privacy by Design）是指“通过技术设计保护数据”。（https://gdpr-info.eu/issues/privacy-by-design）
 
 ```
 Token Economy: How the Web3 reinvents the Internet.

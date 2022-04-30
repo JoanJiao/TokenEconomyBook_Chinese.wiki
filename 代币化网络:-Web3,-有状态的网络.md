@@ -4,19 +4,19 @@
 
 这些问题有其历史根源，由于计算机出现在互联网之前，在个人计算机应用早期，人们无法将文件从一台计算机发送到另一台计算机。你需要将文件保存在软盘上，走到需要该文件的人那里，然后将文件复制到他们的计算机上，以便给他们使用。如果那个人在另一个国家，你需要去邮局把软盘寄给他们。互联网协议（IP）的出现结束了这种情况，它将所有的独立计算机与数据传输协议连接起来，使得数据的传输速度更快，并降低了信息交换的交易成本。然而，我们今天使用的互联网仍然主要建立在独立计算机的概念之上，其中大部分数据集中存储和管理在受信任机构的服务器上。这些服务器上的数据受到防火墙的保护，需要系统管理员来管理存储在服务器上的数据的安全性。
 
-1990 年代初万维网（WWW）的出现提高了互联网的可用性，其网站具有视觉吸引力且易于浏览。十年后，互联网变得更加成熟和可编程。我们看到了所谓的 Web2 的兴起，它为我们带来了社交媒体、电子商务和知识平台。 Web2 彻底改变了社交互动，使信息、商品和服务的生产者和消费者更加紧密地联系在一起。 Web2 使我们能够在全球范围内享受点对点 (P2P) 交互，但始终需要一个中间人——一个平台，来充当两个互不认识或互不信任的人之间的可信中介。虽然这些互联网平台在创建 P2P 经济方面做得非常出色，但它们也制定了所有规则并控制着用户的数据。
+1990 年代初万维网（WWW）的出现提高了互联网的可用性，其网站具有视觉吸引力且易于浏览。十年后，互联网变得更加成熟和可编程。我们看到了所谓的 Web2 的兴起，它为我们带来了社交媒体、电子商务和知识平台。 Web2 彻底改变了社交互动，使信息、商品和服务的生产者和消费者更加紧密地联系在一起。 Web2 使我们能够在全球范围内享受点对点 (P2P) 交互，但始终需要一个中间人——一个平台，来充当两个互不认识或互不信任的人之间的可信中介。虽然这些互联网平台在创建点对点经济方面做得非常出色，但它们也制定了所有规则并控制着用户的数据。
 
-在这种背景下，区块链网络似乎成为了下一代互联网的驱动力，有人称之为 Web3。他们重塑了通过 Internet 存储和管理数据的方式，提供了一组独特的数据——一个由网络中的所有节点共同管理的通用状态层。这个独特的状态层，第一次在没有中介的情况下，为互联网提供了原生的价值结算层。它实现了真正的 P2P 交易，而这一切都始于比特币的出现。
+在这种背景下，区块链网络似乎成为了下一代互联网的驱动力，有人称之为 Web3。它们重塑了通过 Internet 存储和管理数据的方式，提供了一组独特的数据——一个由网络中的所有节点共同管理的通用状态层。这个独特的状态层，第一次在没有中介的情况下，为互联网提供了原生的价值结算层。它实现了真正的点对点交易，而这一切都始于比特币的出现。
 
-Web2 是一场前端革命，而 Web3 则是一场后端革命。Web3 彻底改造了互联网在后端的连接方式，将互联网的系统功能与计算机的系统功能相结合。但是，对于普通用户而言，互联网前端不会有太大变化。Web3 代表一组以分布式账本为骨干的协议，其中的数据由 P2P 计算机网络协同管理。管理规则在协议中正式化，并由所有网络参与者的大多数共识所保护，网络参与者的活动受到网络代币的激励。该协议将网络的治理规则正式化，并确保彼此不认识或不信任的人通过网络达成或解决协议。如果试图操纵服务器上的数据，就类似于要闯入一幢房子，房子有围栏和报警系统保障安全。而 Web3 的设计方式使得要操纵数据，就好像要在全球很多地方同时闯入大量带有围栏和报警系统的房子，这当然也有可能，但是成本会高得离谱。
+Web2 是一场前端革命，而 Web3 则是一场后端革命。Web3 彻底改造了互联网在后端的连接方式，将互联网的系统功能与计算机的系统功能相结合。但是，对于普通用户而言，互联网前端不会有太大变化。Web3 代表一组以分布式账本为骨干的协议，其中的数据由点对点计算机网络协同管理。管理规则在协议中正式化，并由所有网络参与者的大多数共识所保护，网络参与者的活动受到网络代币的激励。该协议将网络的治理规则正式化，并确保彼此不认识或不信任的人通过网络达成或解决协议。如果试图操纵服务器上的数据，就类似于要闯入一幢房子，房子有围栏和报警系统保障安全。而 Web3 的设计方式使得要操纵数据，就好像要在全球很多地方同时闯入大量带有围栏和报警系统的房子，这当然也有可能，但是成本会高得离谱。
 
 图1：Web 的历史
 
 ## 区块链：一个有状态的协议
 
-The Internet we use today is “stateless.” It doesn’t have a native mechanism to transfer what computer science refers to as “state.” State refers to information, or the status of “Who is who?”; “Who owns what?”; and “Who has the right to do what?” in a network. The ability to transfer value easily and P2P is essential for efficient markets, and “state” is a key property for managing and transfering values. In the Web3, values are represented by cryptographically secured tokens.
+我们今天使用的互联网是“无状态的”（stateless）。它没有本地机制来传输计算机科学所称的“状态”（state）。状态是指信息，或者说在一个网络中关于“谁是谁？”、“谁拥有什么？”、“谁有权做什么？”的状态。对于有效市场来说，轻松地、点对点转移价值的能力至关重要，而“状态”是管理和转移价值的关键属性。在 Web3 中，加密安全代币就代表着价值。
 
-If you can’t hold state in the Internet, you cannot transfer value without centralized institutions acting as clearing entities. While today’s Internet has accelerated information transfer by orders of magnitude of what was possible before, we still need trusted institutions such as Internet platform providers to broker our actions as a workaround for this lack of state. Stateless protocols like the current Web only manage the transfer of information, where the sender or receiver of that information is unaware of the state of the other. This lack of state is based on the simplicity of the protocols that the Web is built on, such TCP/IP, SMTP, or HTTP. This family of protocols regulates the transmission of data, not how data is stored. Data could be stored centrally, or decentrally. For many reasons, centralized data storage became the mainstream form of data storage and management.
+如果你不能在互联网上拥有状态，你就不能在没有中心化机构作为清算实体的情况下转移价值。虽然今天的互联网已将信息传输速度提高了以前的 N 个数量级，但我们仍然需要互联网平台提供商等值得信赖的机构来促成我们的行为，以解决这种缺乏状态的问题。像当前 Web 这样的无状态协议只管理信息的传输，而信息的发送者或接收者都不知道对方的状态。这种状态的缺乏是由于构建 Web 的协议的简单性，例如 TCP/IP、SMTP 或 HTTP 协议。 这一系列协议规范了数据的传输，而不是数据的存储方式。数据可以集中存储，也可以分散存储。由于多种原因，集中式数据存储成为了数据存储和管理的主流形式。
 
 The introduction of session cookies and centralized service providers offered workarounds to this stateless Web. Session cookies were invented so web-based applications could preserve state on local devices. Before session cookies—in the early days of the WWW—we had no browsing history, no favorite sites saved, and no auto-complete, which meant that we had to resubmit our user information every time we were using a website. While session cookies provide better usability, these cookies are created and controlled by a service provider, such as Google, Amazon, Facebook, your bank, your university, etc., whose role is to provide and manage the state of their user.
 

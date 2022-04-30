@@ -1,6 +1,6 @@
 > 如果说 Web1 (WWW) 彻底改变了信息，Web2 彻底改变了交互，那么 Web3 就有可能彻底改变协议和价值交换。 Web3 改变了互联网后端的数据结构，引入了一个通用的状态层，通过使用代币激励网络参与者。这个 Web3 的主干以一系列区块链网络或类似的分布式账本为代表。
 
-我们今天拥有的互联网已经出了问题。我们无法控制我们的数据，也没有原生价值结算层。在互联网被大规模采用的 30 年后，我们的数据架构仍然基于独立计算机的概念——数据在服务器上集中存储和管理，并由客户端发送或检索。每次我们通过 Internet 进行交互时，我们的数据副本都会发送到服务提供商的服务器，每次发生这种情况时，我们都会失去对数据的控制。因此，即使我们生活在一个日益互联的世界，我们的数据大多都还是集中存储的：在本地或远程服务器上，在我们的个人计算机、移动设备、闪存驱动器上，以及越来越多地存储在我们的手表、汽车、电视、或冰箱上。这引发了信任问题。我是否可以信任那些存储和管理我数据的人员和机构，不会在内部或者外部、有意或无意地发生任何形式的腐败？集中式数据结构不仅会引发个人数据的安全、隐私和控制问题，还会在商品和服务的供应链中产生许多低效问题。
+我们今天所拥有的互联网是有问题的。我们无法控制我们的数据，也没有原生价值结算层。在互联网被大规模采用的 30 年后，我们的数据架构仍然基于独立计算机的概念——数据在服务器上集中存储和管理，并由客户端发送或检索。每次我们通过 Internet 进行交互时，我们的数据副本都会发送到服务提供商的服务器，每次发生这种情况时，我们都会失去对数据的控制。因此，即使我们生活在一个日益互联的世界，我们的数据大多都还是集中存储的：在本地或远程服务器上，在我们的个人计算机、移动设备、闪存驱动器上，以及越来越多地存储在我们的手表、汽车、电视、或冰箱上。这引发了信任问题。我是否可以信任那些存储和管理我数据的人员和机构，不会在内部或者外部、有意或无意地发生任何形式的腐败？集中式数据结构不仅会引发个人数据的安全、隐私和控制问题，还会在商品和服务的供应链中产生许多低效问题。
 
 这些问题有其历史根源，由于计算机出现在互联网之前，在个人计算机应用早期，人们无法将文件从一台计算机发送到另一台计算机。你需要将文件保存在软盘上，走到需要该文件的人那里，然后将文件复制到他们的计算机上，以便给他们使用。如果那个人在另一个国家，你需要去邮局把软盘寄给他们。互联网协议（IP）的出现结束了这种情况，它将所有的独立计算机与数据传输协议连接起来，使得数据的传输速度更快，并降低了信息交换的交易成本。然而，我们今天使用的互联网仍然主要建立在独立计算机的概念之上，其中大部分数据集中存储和管理在受信任机构的服务器上。这些服务器上的数据受到防火墙的保护，需要系统管理员来管理存储在服务器上的数据的安全性。
 
@@ -38,13 +38,13 @@ Web3 开发者社区在过去几年中一直在发展。不同的团队正在研
 
 在为 Web3 开发补充技术时，最紧迫的应用研究问题之一是如何用代币奖励网络参与者，以使网络保持抗攻击性。例如，去中心化文件存储解决方案、去中心化计算、数据分析或声誉的激励机制。目前业内正在试验许多不同的共识机制，例如：“可检索性证明”（Proof-of-Retrievability）、“存储证明”（Proof-of-Storage）和“时空证明”（Proof-of-Spacetime）。而完全去中心化的解决方案，例如 IPFS 和 Swarm，尚未在功能上得以实现。
 
-虽然分布式架构比其前身 Web2 集中式架构更具弹性，但它们也更慢。速度、性能和可用性是 Web3 的瓶颈，一旦 Web3 的核心组件启动并运行，这些瓶颈很可能会随着时间的推移而得到解决（延伸阅读：附件 - 可扩展性）。互联网的未来很可能会更加去中心化，但这并不意味着我们将完全摆脱中心化系统。集中式系统具有其优势并且可能会占上风，至少对于特定用例而言。
+虽然分布式架构比其前身 Web2 集中式架构更具弹性，但它们也更慢。速度、性能和可用性是 Web3 的瓶颈，一旦 Web3 的核心组件启动并运行，这些瓶颈很可能会随着时间的推移而得到解决（延伸阅读：附录 - 可扩展性）。互联网的未来很可能会更加去中心化，但这并不意味着我们将完全摆脱中心化系统。集中式系统具有其优势并且可能会占上风，至少对于特定用例而言。
 
 图 1.3：Web2 vs. Web3 应用
 
 ## Web3 上的去中心化应用
 
-与在单台计算机上运行的集中式应用相反，分布式应用在计算机的点对点网络上运行。它们自点对点网络出现以来就已经存在，并不一定需要在区块链网络上运行。虽然区块链网络是一种特定类型的点对点网络，但诸如“Tor”、“BitTorrent”、“Popcorn Time”和“BitMessage”这些都是在点对点网络上运行的去中心化应用案例，而非在区块链网络上运行的案例（延伸阅读：附件 - 比特币和 Web3 的起源）。
+与在单台计算机上运行的集中式应用相反，分布式应用在计算机的点对点网络上运行。它们自点对点网络出现以来就已经存在，并不一定需要在区块链网络上运行。虽然区块链网络是一种特定类型的点对点网络，但诸如“Tor”、“BitTorrent”、“Popcorn Time”和“BitMessage”这些都是在点对点网络上运行的去中心化应用案例，而非在区块链网络上运行的案例（延伸阅读：附录 - 比特币和 Web3 的起源）。
 
 传统应用程序使用 HTML、CSS 或 javascript 来呈现网页或移动应用。网页或移动应用的前端与一个或多个集中式数据库进行交互。例如，当你使用 Twitter、Facebook、Amazon 或 Airbnb 等服务时，该网页将调用 API 来处理存储在其服务器上的你的个人数据和其他必要信息，并在前端显示出来。这些应用使用用户 ID 和密码来识别和验证，安全性较低，因为个性化数据存储在服务提供商的服务器上。
 
@@ -68,49 +68,62 @@ Web3 开发者社区在过去几年中一直在发展。不同的团队正在研
 
 ## 章节参考 & 延伸阅读
 
-- Benet, Juan: “IPFS - Content Addressed, Versioned, P2P File System (DRAFT 3),” retrieved, Sept 10, 2018: https://ipfs.io/ipfs/QmR7GSQM93Cx5eAg6a6yRzNde1FQv7uL6X1o4k7zrJa3LX/ipfs.draft3.pdf
+- Benet, Juan: “IPFS-内容寻址、版本、P2P文件系统（草案3),” 检索，2018年9月10日: https://ipfs.io/ipfs/QmR7GSQM93Cx5eAg6a6yRzNde1FQv7uL6X1o4k7zrJa3LX/ipfs.draft3.pdf
 
-- Ehrsam, Fred; “The dApp Developer Stack: The Blockchain Industry Barometer”, Apr 30, 2017, retrieved from: https://medium.com/@FEhrsam/the-dapp-developer-stack-the-blockchain-industry-barometer-8d55ec1c7d4
+- Ehrsam, Fred; “dApp开发者栈：区块链行业晴雨表”，2017年4月30日，检索自：
+https://medium.com/@FEhrsam/the-dapp-developer-stack-the-blockchain-industry-barometer-8d55ec1c7d4
 
-- Gaúcho Pereira Felipe Gaúcho: “The Web3 Video Stack Charting the infrastructure for a decentralized mediaverse!”Aug 16, 2018, retrieved from: https://tokeneconomy.co/web3videostack-c423481c32a5
+- Gaúcho Pereira Felipe Gaúcho: “Web3 视频栈绘制了一个去中心化媒体世界的基础设施!”2018年8月16日，检索自: 
+https://tokeneconomy.co/web3videostack-c423481c32a5
 
-- Gillies, James; Cailliau, Robert: “How the Web was Born: The Story of the World Wide Web”, Oxford University Press, 2000, retrieved from https://books.google.de/books?id=pIH-JijUNS0C&lpg=PA25&ots=MKZj0F7pJN&pg=PA25&redir_esc=y#v=onepage&q&f=false
+- Gillies, James; Cailliau, Robert: “网络是如何诞生的：万维网的故事”，牛津大学出版社，2000年，摘自：
+https://books.google.de/books?id=pIH-JijUNS0C&lpg=PA25&ots=MKZj0F7pJN&pg=PA25&redir_esc=y#v=onepage&q&f=false
 
-- Koblitz, N.: „Elliptic curve cryptosystems“. Mathematics of Computation. 48 (177): 203–209, 1987
+- Koblitz, N.:“椭圆曲线密码系统（Elliptic curve cryptosystems）”. 计算数学（Mathematics of Computation）. 48 (177): 203–209, 1987
 
-- Laplante, Philip A.: “Dictionary of Computer Science, Engineering and Technology”, 2000, CRC Press. p. 466.
+- Laplante, Philip A.: 《计算机科学、工程与技术词典》（“Dictionary of Computer Science, Engineering and Technology”）, 2000, CRC Press. p. 466.
 
-- McConaghy, Trent: “Blockchain Infrastructure Landscape: A First Principles Framing Manifesting Storage, Computation, and Communications”, Jul 15, 2017, retrieved from: https://medium.com/@trentmc0/blockchain-infrastructure-landscape-a-first-principles-framing-92cc5549bafe
+- McConaghy, Trent: “区块链基础设施景观：构建存储、计算和通信表现的第一原则”，2017年7月15日，检索自：
+https://medium.com/@trentmc0/blockchain-infrastructure-landscape-a-first-principles-framing-92cc5549bafe
 
-- Miller, V.; “Use of elliptic curves in cryptography”. CRYPTO. Lecture Notes in Computer Science. 85. pp. 417–426, 1985
+- Miller, V.; “密码学中曲线的应用（Use of elliptic curves in cryptography）”，《密码学》（CRYPTO），计算机科学讲义（Lecture Notes in Computer Science）. 85. pp. 417–426, 1985
 
-- Misra, Jayadev: “A Discipline of Multiprogramming: Programming Theory for Distributed Applications” Springer, 2001.
+- Misra, Jayadev: 《多编程的一门学科：分布式应用程序的编程理论》（“A Discipline of Multiprogramming: Programming Theory for Distributed Applications” ）Springer, 2001.
 
-- Monegro, Joel: “Fat Protocols”, Aug 8, 2016, retrieved from: https://www.usv.com/blog/fat-protocols
+- Monegro, Joel: “脂肪协议”, 2016年8月8日, 检索自：
+https://www.usv.com/blog/fat-protocols
 
-- Nakamoto, Satoshi: „Bitcoin: A Peer-to-Peer Electronic Cash System,“ Bitcoin.org, 2008, Archived from the original on 20 March 2014, retrieved from: https://bitcoin.org/bitcoin.pdf
+- Nakamoto, Satoshi: “比特币：一种点对点的电子现金系统” Bitcoin.org, 2008, 2014年3月20日从原文存档，检索自：
+https://bitcoin.org/bitcoin.pdf
 
-- N.N.: “Web3 Foundation - Website,” retrieved from: https://web3.foundation/
+- N.N.: “Web3 基金网站”，检索自：
+https://web3.foundation/
 
-- N.N.: “Comprehensive wiki of generalised Web3 stack,” retrieved, Sept 10, 2018: https://github.com/w3f/Web3-wiki/wiki
+- N.N.: “通用Web3堆栈的综合维基” 2018年9月10日，检索自：
+https://github.com/w3f/Web3-wiki/wiki
 
-- Pon, Bruce: “Blockchain will usher in the era of decentralised computing”, Apr 15, 2016, retrieved from: https://blog.bigchaindb.com/blockchain-will-usher-in-the-era-of-decentralised-computing-7f35e94af0b6
+- Pon, Bruce: “区块链将迎来分布式计算时代”，2016年4月15日，摘自：
+https://blog.bigchaindb.com/blockchain-will-usher-in-the-era-of-decentralised-computing-7f35e94af0b6
 
-- Samani, Kyle: “The Web3 Stack”, July 10, 2018, retrieved from: https://multicoin.capital/2018/07/10/the-web3-stack/
+- Samani, Kyle: “Web3 技术栈”，2018年7月10日，摘自：
+https://multicoin.capital/2018/07/10/the-web3-stack/
 
-- Stallings, W.: “Computer Networking with Internet Protocols and Technology”, Pearson Education, 2004.
+- Stallings, W.: “计算机网络与互联网协议和技术（Computer Networking with Internet Protocols and Technology）”, Pearson Education, 2004.
 
-- Tekisalp, Emre: “Understanding Web 3 — A User Controlled Internet. Coinbase breaks down the motivation and technology behind the development of Web 3”, Coinbase, Aug 29, 2018, retrieved from : https://blog.coinbase.com/understanding-web-3-a-user-controlled-internet-a39c21cf83f3
+- Tekisalp, Emre: “了解 Web 3 — 用户控制的互联网。 Coinbase 剖析 Web 3 开发背后的动机和技术（Understanding Web 3 — A User Controlled Internet. Coinbase breaks down the motivation and technology behind the development of Web 3）”, Coinbase, 2018年8月29日, 检索自：
+https://blog.coinbase.com/understanding-web-3-a-user-controlled-internet-a39c21cf83f3
 
-- Thomas, John; Mantri, Pam: "Complex Adaptive Blockchain Governance", MATEC Web of Conferences 223, 01010 (2018) https://doi.org/10.1051/matecconf/201822301010 ICAD 2018, , retrieved from: https://www.matec-conferences.org/articles/matecconf/pdf/2018/82/matecconf_icad2018_01010.pdf
+- Thomas, John; Mantri, Pam: "复杂的自适应区块链治理（Complex Adaptive Blockchain Governance）", MATEC Web of Conferences 223, 01010 (2018) https://doi.org/10.1051/matecconf/201822301010 ICAD 2018, , retrieved from: https://www.matec-conferences.org/articles/matecconf/pdf/2018/82/matecconf_icad2018_01010.pdf
 
-- Tual, Stephan: “Web 3.0 Revisited — Part One: “Across Chains and Across Protocols”, May 26, 2017: https://blog.stephantual.com/web-3-0-revisited-part-one-across-chains-and-across-protocols-4282b01054c5
+- Tual, Stephan: “重温 Web 3.0 — 第一部分：“跨链和跨协议（Web 3.0 Revisited — Part One: “Across Chains and Across Protocols）”, 2017年5月26日：https://blog.stephantual.com/web-3-0-revisited-part-one-across-chains-and-across-protocols-4282b01054c5
 
-- Vinton G. Cerf; Robert E. Kahn (May 1974). „A Protocol for Packet Network Intercommunication“. IEEE Transactions on Communications. 22 (5): 637–648. doi:10.1109/tcom.1974.
+- Vinton G. Cerf; Robert E. Kahn (May 1974). “一种分组网络互通协议（A Protocol for Packet Network Intercommunication）”. IEEE通讯汇刊（IEEE Transactions on Communications）. 22 (5): 637–648. doi:10.1109/tcom.1974.
 
-- Wolpert, John: “Bring on the Stateful Internet”, Aug 2, 2018, retrieved from: https://media.consensys.net/bring-on-the-stateful-internet-d589adc7bb65
+- Wolpert, John: “开启有状态的互联网（Bring on the Stateful Internet）”, 2014年8月2日，检索自：
+https://media.consensys.net/bring-on-the-stateful-internet-d589adc7bb65
 
-- Wood, Gavin: “ĐApps: What Web 3.0 Looks Like”, April 17. 2014, retrieved from: http://gavwood.com/dappsweb3.html
+- Wood, Gavin: “DApps：Web3.0 是什么样的？（ĐApps: What Web 3.0 Looks Like）”, 2014年4月17日，检索自：
+http://gavwood.com/dappsweb3.html
 
 - Filecoin: https://filecoin.io/
 

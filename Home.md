@@ -2,47 +2,47 @@ Licence: Creative Commons CC-BY-NC-SA | https://creativecommons.org/licenses/by-
 
 Read book in other languages: https://github.com/Token-Economy-Book/
 
-Table of Contents (English Original)
+目录
 
-Imprint & Licence
-- About the Book
-- How to Read This Book
-- Aknowledgements
-- Tables & Figures
-- Introduction
+打印和许可
+- 关于本书
+- 如何阅读本书
+- 致谢
+- 表格和数字
+- 介绍
 
-Web3 Basics
-- Tokenized Networks: Web3, the Stateful Web
-- Keeping Track of the Tokens: Bitcoin, Blockchain, & Other Distributed Ledgers
-- Token Security: Cryptography
-- Who Controls The Tokens? User-Centric Identities
+Web3 基础
+- 代币化网络: Web3, 有状态的网络
+- 代币追踪：比特币、区块链和其他分布式账本
+- 代币安全：密码学
+- 谁控制代币？以用户为中心的身份
 
-Web3 Applications
-- Smart Contracts
-- Institutional Economics of Web3 Networks & other DAOs
-- Governance of Web3 Networks & Other DAOs
-- Tokens
+Web3 应用
+- 智能合约
+- Web3 网络和其他 DAO 的制度经济学
+- Web3 网络和其他 DAO 的治理
+- 代币
 
-Token Economics & Decentralized Finance
-- The Future of Money & Decentralized Finance (DeFi)
-- Stable Tokens
-- Privacy Tokens
-- Trading Tokens, Atomic Swaps & DEX
-- Lending Tokens - Decentralized Credit Systems
-- Token Sales: ICOs, ITOs, IEOs, STOs
+代币经济学和去中心化金融
+- 货币的未来与去中心化金融 (DeFi) 
+- 稳定币
+- 隐私代币（Privacy Tokens）
+- 代币交易、原子交换（Atomic Swaps） & 去中心化交易所（DEX）
+- 代币借贷 - 去中心化信用系统
+- 代币销售: ICOs, ITOs, IEOs, STOs
 
-Token Use Cases
-- Asset Tokens & Fractional Ownership
-- Purpose-Driven Tokens
-- Steemit, Hive & Reddit: Tokenized Social Networks
-- Basic Attention Token: Advertising Reinvented
-- Token Curated Registries - The New Search?
-- How to Design a Token System
+代币应用案例
+- 资产代币和部分所有权
+- 目的驱动的代币（Purpose-Driven Tokens）
+- Steemit、Hive 和 Reddit：代币化社交网络
+- 注意力代币（Basic Attention Token）: 重塑广告
+- 代币管理注册表（Token Curated Registries） - 新型搜索？
+- 如何设计一个代币系统？
 
-Annex
-- Origins of Bitcoin & the Web3
-- Blockchain Scalability Solutions
-- Libra & Celo
+附件
+- 比特币和 Web3 的起源
+- 区块链可扩展性解决方案
+- 天秤币（Libra） & Celo 币
 
 ```
 Token Economy: How the Web3 reinvents the Internet.

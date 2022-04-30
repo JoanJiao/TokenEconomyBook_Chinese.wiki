@@ -32,7 +32,7 @@ Web3 应用
 - 代币管理注册表（Token Curated Registries） - 新型搜索？
 - 如何设计一个代币系统？
 
-附件
+附录
 - 比特币和 Web3 的起源
 - 区块链可扩展性解决方案
 - 天秤币（Libra） & Celo 币

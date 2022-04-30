@@ -6,7 +6,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 
 [1、Web3 基础](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/Web3-%E5%9F%BA%E7%A1%80)
 - [1.1 代币化网络: Web3, 有状态的网络](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/%E4%BB%A3%E5%B8%81%E5%8C%96%E7%BD%91%E7%BB%9C:-Web3,-%E6%9C%89%E7%8A%B6%E6%80%81%E7%9A%84%E7%BD%91%E7%BB%9C)
-- 1.2 代币追踪：比特币、区块链和其他分布式账本
+- 1.2 代币追溯：比特币、区块链和其他分布式账本
 - 1.3 代币安全：密码学
 - 1.4 谁控制代币？以用户为中心的身份
 

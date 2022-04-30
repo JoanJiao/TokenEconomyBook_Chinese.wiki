@@ -4,19 +4,19 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 
 目录
 
-[1. Web3 基础](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/Web3-%E5%9F%BA%E7%A1%80)
+[1、Web3 基础](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/Web3-%E5%9F%BA%E7%A1%80)
 - [1.1 代币化网络: Web3, 有状态的网络](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/%E4%BB%A3%E5%B8%81%E5%8C%96%E7%BD%91%E7%BB%9C:-Web3,-%E6%9C%89%E7%8A%B6%E6%80%81%E7%9A%84%E7%BD%91%E7%BB%9C)
 - 1.2 代币追踪：比特币、区块链和其他分布式账本
 - 1.3 代币安全：密码学
 - 1.4 谁控制代币？以用户为中心的身份
 
-2. Web3 应用
+2、Web3 应用
 - 2.1 智能合约
 - 2.2 Web3 网络和其他 DAO 的制度经济学
 - 2.3 Web3 网络和其他 DAO 的治理
 - 2.4 代币
 
-3. 代币经济学和去中心化金融
+3、代币经济学和去中心化金融
 - 3.1 货币的未来与去中心化金融 (DeFi) 
 - 3.2 稳定币
 - 3.3 隐私代币（Privacy Tokens）
@@ -24,7 +24,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 - 3.5 代币借贷 - 去中心化信用系统
 - 3.6 代币销售: ICOs, ITOs, IEOs, STOs
 
-4. 代币应用案例
+4、代币应用案例
 - 4.1 资产代币和部分所有权
 - 4.2 目的驱动的代币（Purpose-Driven Tokens）
 - 4.3 Steemit、Hive 和 Reddit：代币化社交网络
@@ -32,7 +32,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 - 4.5 代币管理注册表（Token Curated Registries） - 新型搜索？
 - 4.6 如何设计一个代币系统？
 
-5. 附录
+5、附录
 - 5.1 比特币和 Web3 的起源
 - 5.2 区块链可扩展性解决方案
 - 5.3 天秤币（Libra） & Celo 币

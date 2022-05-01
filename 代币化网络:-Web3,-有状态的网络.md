@@ -12,7 +12,7 @@ Web2 是一场前端革命，而 Web3 则是一场后端革命。Web3 彻底改�
 
 图 1.1：Web 的历史
 
-https://github.com/JoanJiao/TokenEconomyBook_Chinese/blob/93714a43bb69065514523d5bdcdb369a2b706c20/imgs/1.1.JPG
+imgs/1.1.JPG
 
 ## 区块链：一个有状态的协议
 

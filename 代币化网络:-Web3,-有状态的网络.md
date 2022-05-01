@@ -149,20 +149,3 @@ http://gavwood.com/dappsweb3.html
 [^1]: 请注意，其他域也使用类似的术语，例如 Web 3.0，它们通常指的是更智能的 Web 或语义网，包括机器学习和 AI，专注于几种关键新兴技术的融合。在区块链的语境中，这个词被业内很多人用来指代更加去中心化的互联网，一般被称为Web3（不是Web 3.0）。
 
 [^2]: “设计隐私”（Privacy by Design）是指“通过技术设计保护数据”。（https://gdpr-info.eu/issues/privacy-by-design）
-
-```
-Token Economy: How the Web3 reinvents the Internet.
-Second edition, first amended printing, Nov 2020. The first edition was published by BlockchainHub Berlin https://blockchainhub.net in June 2019 under the title “Token Economy: How Blockchain & Smart contracts revolutionize the Economy” and had two amended editions.
-
-Author: Shermin Voshmgir
-BibTeX: @book{voshmgir2020token, title={Token Economy: How the Web3 reinvents the Internet}, author={Voshmgir, Shermin}, year={2020}, publisher={Token Kitchen} }
-
-LICENCE: Copyleft 2020, Shermin Voshmgir:Creative Commons CC-BY-NC-SA This license allows reusers to distribute, remix, adapt, and build upon the material in any medium or format for noncommercial purposes only, and only so long as attribution is given to the creator. If you remix, adapt, or build upon the material, you must license the modified material under identical terms.
-For commercial permissions contact: hello@token.kitchen
-
-Comments: There are various possibilities of forking the text of the book: You could add code contributions to the theoretical examples mentioned in this book, create future iterations with new /modified chapters or translate this book into another language, and distribute it non-commercially (for free). To do this you can fork the wiki and start translating the texts under your own Github account anytime and publish the modified/translated book on Github directly. I can send you the original AI files for creating translated version of the graphics. Please not that with this licence you are not allowed to sell the book or use it for other commercial projects, but I can try and support you get funding with a Gitcoin Grant or any other crowdfunding campaign, so you get money for the work you put in. 
-
-If you plan a translation, or other iteration of the book, best to coordinate with me to avoid redundancies, in case someone else is already working on a similar translation/version. 
-
-Print book (paperback & hardcopy) and eBook editions are also available on Amazon (https://amzn.to/2W7lQ8h) & other online bookstores. Other languages: https://github.com/Token-Economy-Book/
-```

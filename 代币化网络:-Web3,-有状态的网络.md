@@ -46,6 +46,8 @@ Web3 开发者社区在过去几年中一直在发展。不同的团队正在研
 
 图 1.3：Web2 vs. Web3 应用
 
+![](https://github.com/JoanJiao/TokenEconomyBook_Chinese/blob/93714a43bb69065514523d5bdcdb369a2b706c20/imgs/1.3.JPG)
+
 ## Web3 上的去中心化应用
 
 与在单台计算机上运行的集中式应用相反，分布式应用在计算机的点对点网络上运行。它们自点对点网络出现以来就已经存在，并不一定需要在区块链网络上运行。虽然区块链网络是一种特定类型的点对点网络，但诸如“Tor”、“BitTorrent”、“Popcorn Time”和“BitMessage”这些都是在点对点网络上运行的去中心化应用案例，而非在区块链网络上运行的案例（延伸阅读：附录 - 比特币和 Web3 的起源）。

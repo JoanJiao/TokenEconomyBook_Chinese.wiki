@@ -10,7 +10,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 - [1.1 代币化网络: Web3, 有状态的网络](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/1.1-%E4%BB%A3%E5%B8%81%E5%8C%96%E7%BD%91%E7%BB%9C:-Web3,-%E6%9C%89%E7%8A%B6%E6%80%81%E7%9A%84%E7%BD%91%E7%BB%9C)
 - [1.2 代币追溯：比特币、区块链和其他分布式账本](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/1.2-%E4%BB%A3%E5%B8%81%E8%BF%BD%E6%BA%AF%EF%BC%9A%E6%AF%94%E7%89%B9%E5%B8%81%E3%80%81%E5%8C%BA%E5%9D%97%E9%93%BE%E5%92%8C%E5%85%B6%E4%BB%96%E5%88%86%E5%B8%83%E5%BC%8F%E8%B4%A6%E6%9C%AC)
 - [1.3 代币安全：密码技术](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/1.3-%E4%BB%A3%E5%B8%81%E5%AE%89%E5%85%A8%EF%BC%9A%E5%AF%86%E7%A0%81%E6%8A%80%E6%9C%AF%EF%BC%88Cryptography%EF%BC%89)
-- 1.4 谁控制代币？以用户为中心的身份
+- [1.4 谁控制代币？以用户为中心的身份](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/1.4-%E8%B0%81%E6%8E%A7%E5%88%B6%E4%BB%A3%E5%B8%81%EF%BC%9F%E4%BB%A5%E7%94%A8%E6%88%B7%E4%B8%BA%E4%B8%AD%E5%BF%83%E7%9A%84%E8%BA%AB%E4%BB%BD)
 
 2、Web3 应用
 - 2.1 智能合约

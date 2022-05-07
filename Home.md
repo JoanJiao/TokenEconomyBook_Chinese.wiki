@@ -14,7 +14,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 
 [2、Web3 应用](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/2.-Web3-%E5%BA%94%E7%94%A8)
 - [2.1 智能合约](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/2.1-%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6)
-- 2.2 Web3 网络和其他 DAO 的制度经济学
+- [2.2 Web3 网络和其他 DAO 的制度经济学](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/2.2-Web3-%E7%BD%91%E7%BB%9C%E5%92%8C%E5%85%B6%E4%BB%96-DAO-%E7%9A%84%E5%88%B6%E5%BA%A6%E7%BB%8F%E6%B5%8E%E5%AD%A6)
 - 2.3 Web3 网络和其他 DAO 的治理
 - 2.4 代币
 

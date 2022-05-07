@@ -2,7 +2,8 @@ Token Economy: How the Web3 reinvents the Internet.
 Second edition, first amended printing, Nov 2020. The first edition was published by BlockchainHub Berlin https://blockchainhub.net in June 2019 under the title “Token Economy: How Blockchain & Smart contracts revolutionize the Economy” and had two amended editions.
 
 Author: Shermin Voshmgir
-Translators:
+
+Translator:JoanJiao (xuexiixuexi@foxmail.com)
 
 BibTeX: @book{voshmgir2020token, title={Token Economy: How the Web3 reinvents the Internet}, author={Voshmgir, Shermin}, year={2020}, publisher={Token Kitchen} }
 

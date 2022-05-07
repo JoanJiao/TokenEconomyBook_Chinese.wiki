@@ -13,7 +13,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 - [1.4 谁控制代币？以用户为中心的身份](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/1.4-%E8%B0%81%E6%8E%A7%E5%88%B6%E4%BB%A3%E5%B8%81%EF%BC%9F%E4%BB%A5%E7%94%A8%E6%88%B7%E4%B8%BA%E4%B8%AD%E5%BF%83%E7%9A%84%E8%BA%AB%E4%BB%BD)
 
 [2、Web3 应用](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/2.-Web3-%E5%BA%94%E7%94%A8)
-- 2.1 智能合约
+- [2.1 智能合约](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/2.1-%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6)
 - 2.2 Web3 网络和其他 DAO 的制度经济学
 - 2.3 Web3 网络和其他 DAO 的治理
 - 2.4 代币

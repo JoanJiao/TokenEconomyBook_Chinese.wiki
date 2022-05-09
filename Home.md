@@ -11,7 +11,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 - [关于本书](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/%E5%85%B3%E4%BA%8E%E6%9C%AC%E4%B9%A6)
 - [如何阅读本书](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/%E5%A6%82%E4%BD%95%E9%98%85%E8%AF%BB%E6%9C%AC%E4%B9%A6)
 - [致谢](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/%E8%87%B4%E8%B0%A2)
-- [表格和图表]()
+- [表格和图表](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/%E8%A1%A8%E6%A0%BC%E5%92%8C%E5%9B%BE%E8%A1%A8)
 - [引言]()
 
 [1、Web3 基础](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/1.-Web3-%E5%9F%BA%E7%A1%80)

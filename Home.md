@@ -8,7 +8,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 
 前言
 - [版权及许可](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/%E7%89%88%E6%9D%83%E5%8F%8A%E8%AE%B8%E5%8F%AF)
-- [关于本书]()
+- [关于本书](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/%E5%85%B3%E4%BA%8E%E6%9C%AC%E4%B9%A6)
 - [如何阅读本书]()
 - [致谢]()
 - [表格和图表]()

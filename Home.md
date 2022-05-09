@@ -12,7 +12,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 - [如何阅读本书](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/%E5%A6%82%E4%BD%95%E9%98%85%E8%AF%BB%E6%9C%AC%E4%B9%A6)
 - [致谢](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/%E8%87%B4%E8%B0%A2)
 - [表格和图表](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/%E8%A1%A8%E6%A0%BC%E5%92%8C%E5%9B%BE%E8%A1%A8)
-- [引言]()
+- [引言](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/%E5%BC%95%E8%A8%80)
 
 [1、Web3 基础](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/1.-Web3-%E5%9F%BA%E7%A1%80)
 - [1.1 代币化网络: Web3, 有状态的网络](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/1.1-%E4%BB%A3%E5%B8%81%E5%8C%96%E7%BD%91%E7%BB%9C:-Web3,-%E6%9C%89%E7%8A%B6%E6%80%81%E7%9A%84%E7%BD%91%E7%BB%9C)

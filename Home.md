@@ -6,7 +6,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 
 ## 目录
 
-[前言]()
+前言
 - [版权及许可]()
 - [关于本书]()
 - [如何阅读本书]()

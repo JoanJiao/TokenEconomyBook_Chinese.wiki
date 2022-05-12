@@ -26,7 +26,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 - [2.3 Web3 网络和其他 DAO 的治理](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/2.3-Web3-%E7%BD%91%E7%BB%9C%E5%92%8C%E5%85%B6%E4%BB%96-DAO-%E7%9A%84%E6%B2%BB%E7%90%86)
 - [2.4 代币](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/2.4-%E4%BB%A3%E5%B8%81)
 
-3、代币经济学和去中心化金融
+[3、代币经济学和去中心化金融](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/3%E3%80%81%E4%BB%A3%E5%B8%81%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%92%8C%E5%8E%BB%E4%B8%AD%E5%BF%83%E5%8C%96%E9%87%91%E8%9E%8D)
 - 3.1 货币的未来与去中心化金融 (DeFi) 
 - 3.2 稳定币
 - 3.3 隐私代币（Privacy Tokens）

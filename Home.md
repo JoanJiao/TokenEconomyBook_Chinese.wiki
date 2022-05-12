@@ -2,7 +2,7 @@ Licence: Creative Commons CC-BY-NC-SA | https://creativecommons.org/licenses/by-
 
 Read book in other languages: https://github.com/Token-Economy-Book/
 
-中文版有问题请联系：xuexiixuexi@foxmail.com，也欢迎加我`wechat：makeadif`一起学习讨论web3~
+中文版有问题请联系：xuexiixuexi@foxmail.com，也欢迎和我一起学习讨论 web3~
 
 ## 目录
 

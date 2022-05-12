@@ -5,7 +5,7 @@ Second edition, first amended printing, Nov 2020. The first edition was publishe
 
 作者: Shermin Voshmgir
 
-中文版译者：JoanJiao (xuexiixuexi@foxmail.com；wechat：makeadif)
+中文译版有问题请联系：xuexiixuexi@foxmail.com，也欢迎和我一起学习讨论web3~
 
 BibTeX: @book{voshmgir2020token, title={Token Economy: How the Web3 reinvents the Internet}, author={Voshmgir, Shermin}, year={2020}, publisher={Token Kitchen} }
 

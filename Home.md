@@ -29,7 +29,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 [3、代币经济学和去中心化金融](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/3%E3%80%81%E4%BB%A3%E5%B8%81%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%92%8C%E5%8E%BB%E4%B8%AD%E5%BF%83%E5%8C%96%E9%87%91%E8%9E%8D)
 - [3.1 货币的未来与去中心化金融 (DeFi) ](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/3.1-%E8%B4%A7%E5%B8%81%E7%9A%84%E6%9C%AA%E6%9D%A5%E4%B8%8E%E5%8E%BB%E4%B8%AD%E5%BF%83%E5%8C%96%E9%87%91%E8%9E%8D-(DeFi))
 - [3.2 稳定币](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/3.2-%E7%A8%B3%E5%AE%9A%E5%B8%81)
-- 3.3 隐私代币（Privacy Tokens）
+- 3.3 隐私币
 - 3.4 代币交易、原子交换（Atomic Swaps） & 去中心化交易所（DEX）
 - 3.5 代币借贷 - 去中心化信用系统
 - 3.6 代币销售: ICOs, ITOs, IEOs, STOs

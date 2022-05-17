@@ -34,7 +34,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 - [3.5 代币借贷 - 去中心化信贷系统](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/3.5-%E4%BB%A3%E5%B8%81%E5%80%9F%E8%B4%B7%EF%BC%9A%E5%8E%BB%E4%B8%AD%E5%BF%83%E5%8C%96%E4%BF%A1%E8%B4%B7%E7%B3%BB%E7%BB%9F)
 - [3.6 代币销售: ICO, ITO, IEO, STO](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/3.6-%E4%BB%A3%E5%B8%81%E9%94%80%E5%94%AE:-ICO,-ITO,-IEO,-STO)
 
-4、代币应用案例
+[4、代币应用案例](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/4%E3%80%81-%E4%BB%A3%E5%B8%81%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B)
 - 4.1 资产代币和部分所有权
 - 4.2 目的驱动的代币（Purpose-Driven Tokens）
 - 4.3 Steemit、Hive 和 Reddit：代币化社交网络

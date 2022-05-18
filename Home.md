@@ -35,7 +35,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 - [3.6 代币销售: ICO, ITO, IEO, STO](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/3.6-%E4%BB%A3%E5%B8%81%E9%94%80%E5%94%AE:-ICO,-ITO,-IEO,-STO)
 
 [4、代币应用案例](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/4%E3%80%81-%E4%BB%A3%E5%B8%81%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B)
-- 4.1 资产代币和部分所有权
+- [4.1 资产代币和部分所有权](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/4.1-%E8%B5%84%E4%BA%A7%E4%BB%A3%E5%B8%81%E5%92%8C%E9%83%A8%E5%88%86%E6%89%80%E6%9C%89%E6%9D%83)
 - 4.2 目的驱动的代币（Purpose-Driven Tokens）
 - 4.3 Steemit、Hive 和 Reddit：代币化社交网络
 - 4.4 注意力代币（Basic Attention Token）: 重塑广告

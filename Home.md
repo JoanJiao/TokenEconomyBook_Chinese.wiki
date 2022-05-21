@@ -37,7 +37,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 [4、代币应用案例](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/4%E3%80%81-%E4%BB%A3%E5%B8%81%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B)
 - [4.1 资产代币和部分所有权](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/4.1-%E8%B5%84%E4%BA%A7%E4%BB%A3%E5%B8%81%E5%92%8C%E9%83%A8%E5%88%86%E6%89%80%E6%9C%89%E6%9D%83)
 - [4.2 目的驱动型代币](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/4.2-%E7%9B%AE%E7%9A%84%E9%A9%B1%E5%8A%A8%E5%9E%8B%E4%BB%A3%E5%B8%81)
-- 4.3 Steemit、Hive 和 Reddit：代币化社交网络
+- [4.3 Steemit、Hive 和 Reddit：代币化社交网络](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/4.3-Steemit%E3%80%81Hive-%E5%92%8C-Reddit%EF%BC%9A%E4%BB%A3%E5%B8%81%E5%8C%96%E7%A4%BE%E4%BA%A4%E7%BD%91%E7%BB%9C)
 - 4.4 注意力代币（Basic Attention Token）: 重塑广告
 - 4.5 代币管理注册表（Token Curated Registries） - 新型搜索？
 - 4.6 如何设计一个代币系统？

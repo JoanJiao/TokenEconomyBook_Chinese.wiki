@@ -40,7 +40,7 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 - [4.3 Steemit、Hive 和 Reddit：代币化社交网络](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/4.3-Steemit%E3%80%81Hive-%E5%92%8C-Reddit%EF%BC%9A%E4%BB%A3%E5%B8%81%E5%8C%96%E7%A4%BE%E4%BA%A4%E7%BD%91%E7%BB%9C)
 - [4.4 注意力币: 重塑广告](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/4.4-%E6%B3%A8%E6%84%8F%E5%8A%9B%E5%B8%81%EF%BC%9A%E9%87%8D%E5%A1%91%E5%B9%BF%E5%91%8A)
 - [4.5 代币管理记录表：新型搜索？](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/4.5-%E4%BB%A3%E5%B8%81%E7%AE%A1%E7%90%86%E8%AE%B0%E5%BD%95%E8%A1%A8%EF%BC%9A%E6%96%B0%E5%9E%8B%E6%90%9C%E7%B4%A2%EF%BC%9F)
-- 4.6 如何设计一个代币系统？
+- [4.6 如何设计一个代币系统？](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/4.6-%E5%A6%82%E4%BD%95%E8%AE%BE%E8%AE%A1%E4%B8%80%E4%B8%AA%E4%BB%A3%E5%B8%81%E7%B3%BB%E7%BB%9F%EF%BC%9F)
 
 5、附录
 - 5.1 比特币和 Web3 的起源

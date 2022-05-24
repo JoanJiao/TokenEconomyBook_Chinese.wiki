@@ -43,6 +43,6 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 - [4.6 如何设计一个代币系统？](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/4.6-%E5%A6%82%E4%BD%95%E8%AE%BE%E8%AE%A1%E4%B8%80%E4%B8%AA%E4%BB%A3%E5%B8%81%E7%B3%BB%E7%BB%9F%EF%BC%9F)
 
 [5、附录](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/5%E3%80%81%E9%99%84%E5%BD%95)
-- 5.1 比特币和 Web3 的起源
+- [5.1 比特币和 Web3 的起源](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/5.1-%E6%AF%94%E7%89%B9%E5%B8%81%E5%92%8C-Web3-%E7%9A%84%E8%B5%B7%E6%BA%90)
 - 5.2 区块链可扩展性解决方案
 - 5.3 天秤币（Libra） & Celo 币

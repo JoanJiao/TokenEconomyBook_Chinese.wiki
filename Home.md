@@ -44,5 +44,5 @@ Read book in other languages: https://github.com/Token-Economy-Book/
 
 [5、附录](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/5%E3%80%81%E9%99%84%E5%BD%95)
 - [5.1 比特币和 Web3 的起源](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/5.1-%E6%AF%94%E7%89%B9%E5%B8%81%E5%92%8C-Web3-%E7%9A%84%E8%B5%B7%E6%BA%90)
-- 5.2 区块链可扩展性解决方案
+- [5.2 区块链可扩展性解决方案](https://github.com/JoanJiao/TokenEconomyBook_Chinese/wiki/5.2-%E5%8C%BA%E5%9D%97%E9%93%BE%E5%8F%AF%E6%89%A9%E5%B1%95%E6%80%A7%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 - 5.3 天秤币（Libra） & Celo 币
